@@ -1,0 +1,20 @@
+# Flights Guide SEO/GEO 정보
+# 사이트: https://flights.techpawz.com/
+
+## 사이트 주제
+Compare flight routes, fares, and booking strategies. Find cheap tickets with practical guides on airlines, airports, and timing.
+
+## 주요 경로
+- / : 홈 (사이트 소개 및 최신 글)
+- /posts/ : 전체 글 목록
+- /categories/ : 카테고리별 글
+- /tags/ : 태그별 글
+
+## sitemap
+- /sitemap.xml : 전체 글 URL 및 수정일
+- /index.xml : RSS 피드
+
+## SEO/GEO 메타
+- 홈: WebSite + Organization JSON-LD, meta description, og:image 폴백
+- 개별 글: Article + BreadcrumbList JSON-LD (title/description/datePublished/dateModified/permalink/image)
+- 기본 대표 이미지: /og-default.jpg
