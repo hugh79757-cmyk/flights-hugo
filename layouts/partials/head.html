@@ -141,3 +141,6 @@
 {{- if .Params.dateModified }}<meta property="article:modified_time" content="{{ .Params.dateModified }}"/>{{ end }}
 {{- end }}
 {{- /* End Open Graph Tags */ -}}
+
+{{- /* Restore Blowfish CSS/JS dropped when custom head.html overrides theme head */ -}}
+{{- partial "theme-assets.html" . -}}
